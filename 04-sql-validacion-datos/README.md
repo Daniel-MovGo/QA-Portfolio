@@ -1,6 +1,6 @@
 # 04 - Validación de datos con SQL
 
-**Objetivo:** practicar cómo un QA comprueba con SQL que los datos de una tienda en línea sean consistentes: pedidos, impuestos, precios, usuarios y productos.
+**Objetivo:**  cómo un QA comprueba con SQL que los datos de una tienda en línea sean consistentes: pedidos, impuestos, precios, usuarios y productos.
 
 ## Aclaración importante
 
@@ -17,11 +17,7 @@ La base de datos de este proyecto es **de práctica y con datos ficticios**. La 
 | `datos_practica.sql` | Crea las 4 tablas (`usuarios`, `productos`, `pedidos`, `detalle_pedido`) y las llena con datos ficticios |
 | `mis_consultas.sql` | Las 22 consultas, ordenadas por nivel y comentadas |
 
-## Cómo ejecutarlo
 
-1. Abre [dbfiddle.uk](https://dbfiddle.uk) y elige **SQLite**.
-2. Pega `datos_practica.sql` en el panel izquierdo (Schema SQL).
-3. Pega cada consulta de `mis_consultas.sql` en el panel derecho (Query SQL), una a la vez, y pulsa **Run**.
 
 ## Hallazgos: los 8 problemas encontrados
 

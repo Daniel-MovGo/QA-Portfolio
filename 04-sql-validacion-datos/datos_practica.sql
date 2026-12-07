@@ -1,6 +1,6 @@
 -- =====================================================================
 -- Base de datos de PRÁCTICA con datos ficticios (simula una tienda en línea)
--- Probado en SQLite (dbfiddle.uk y sqliteonline.com).
+-- Probado en db-fiddle.com
 -- Las inconsistencias están sembradas a propósito para practicar validación
 -- de datos. No son datos reales de ningún sistema ni cliente.
 -- Reglas de negocio:

@@ -1,7 +1,6 @@
 # Daniel Móvil | Portfolio QA Tester Junior
 
-Hola, soy Daniel, QA Tester Junior (pruebas manuales y funcionales) en Bogotá, Colombia. Hice seis meses de prácticas como Junior Software Testing Engineer en EPAM NEORIS, y aquí reúno ejercicios que muestran cómo pruebo: casos de prueba, defectos documentados en Jira y validación de datos con SQL.
-
+Hola, soy Daniel, QA Tester Junior (pruebas manuales y funcionales) 
 Todo lo que hay en este repositorio está hecho sobre **aplicaciones públicas de práctica y datos ficticios**. No incluye material de ningún cliente ni de ningún empleador.
 
 ## Proyectos
